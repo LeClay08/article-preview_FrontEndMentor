@@ -41,6 +41,8 @@ body {
     background-color: white;
     border-radius: 15px;
     overflow: hidden;
+    box-shadow: 5px 10px 15px var(--Desaturated-Dark-Blue);
+    position: relative;
 }
 
 .image {
@@ -102,4 +104,47 @@ h2, h3 {
 
 .share img {
     width: 15px;
+}
+
+.popup {
+    position: absolute;
+    background-color: var(--Very-Dark-Grayish-Blue);
+    width: 100%;
+    bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    padding: 20px;
+}
+
+.gauche {
+    display: flex;
+    gap: 20px;
+}
+
+.gauche p {
+    letter-spacing: 5px;
+    color: var(--Grayish-Blue);
+    font-family: "Manrope", sans-serif;
+    font-size: var(--text);
+    font-weight: 500;
+}
+
+.droite {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    background-color: white;
+}
+
+.icon-share {
+    width: 20px;
+}
+
+.hidden {
+    /*display: none;
 }
